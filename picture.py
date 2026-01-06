@@ -1,140 +1,130 @@
 
 
-cols = 60  # line width
-rows = 2   # number of dotted lines
+cols = 60  
+rows = 2   
 
 for r in range(rows):
     for c in range(cols):
         print('.', end='')
     print()
-# width = 60
 
-# for i in range(width):
-#     if i == 23:             # first ':'
-#         print(':', end='')
-#     elif 24 <= i <= 28:     # SSSSS
-#         print('S', end='')
-#     elif i in [29, 30]:     # ::
-#         print(':', end='')
-#     else:                   # rest dots
-#         print('.', end='')
 width = 60
 
 # Line 1
 for i in range(width):
-    if i in [0,1]:           # first ::
+    if i in [0,1]:          
         print(':', end='')
-    elif 2 <= i <= 21:       # dots
+    elif 2 <= i <= 21:       
         print('.', end='')
-    elif i in [22,23]:       # next ::
+    elif i in [22,23]:      
         print(':', end='')
-    elif i == 24:            # first S
+    elif i == 24:           
         print('S', end='')
-    elif 25 <= i <= 32:      # ########
+    elif 25 <= i <= 32:    
         print('#', end='')
-    elif 33 <= i <= 34:      # SSSS
+    elif 33 <= i <= 34:     
         print('S', end='')
-    else:                    # remaining dots
+    else:                    
         print('.', end='')
 print()
 
 # Line 2
 for i in range(width):
-    if 21 <= i <= 22:        # first S
+    if 21 <= i <= 22:       
         print('S', end='')
-    elif 23 <= i <= 24:      # #
+    elif 23 <= i <= 24:      
         print('#', end='')
-    elif 25 <= i <= 26:      # @@
+    elif 25 <= i <= 26:      
         print('@', end='')
-    elif 27 <= i <= 29:      # ###
+    elif 27 <= i <= 29:     
         print('#', end='')
-    elif 30 <= i <= 32:      # SSS
+    elif 30 <= i <= 32:      
         print('S', end='')
-    elif 33 <= i <= 35:      # ##
+    elif 33 <= i <= 35:     
         print('#', end='')
-    elif i == 36:            # #
+    elif i == 36:            
         print('#', end='')
     else:
         print('.', end='')
 print()
 
-# //////////////////////
+
 width = 60
 
 for i in range(width):
-    if 19 <= i <= 21:        # first ###
+    if 19 <= i <= 21:        
         print('#', end='')
-    elif 22 <= i <= 25:      # @@@@
+    elif 22 <= i <= 25:      
         print('@', end='')
-    elif 26 <= i <= 31:      # ######
+    elif 26 <= i <= 31:     
         print('#', end='')
-    elif 32 <= i <= 33:      # SS
+    elif 32 <= i <= 33:      
         print('S', end='')
-    elif 34 <= i <= 35:      # ##
+    elif 34 <= i <= 35:     
         print('#', end='')
-    elif 36 <= i <= 37:      # @@
+    elif 36 <= i <= 37:     
         print('@', end='')
-    else:                    # remaining dots
+    else:                   
         print('.', end='')
 print()
 
-# /////////////
+
 width = 60
 
 for i in range(width):
-    if 18 <= i <= 21:       # S####
+    if 18 <= i <= 21:       
         print('S', end='')
-    elif 22 <= i <= 25:     # @@@@
+    elif 22 <= i <= 25:    
         print('@', end='')
-    elif 26 <= i <= 30:     # #####
+    elif 26 <= i <= 30:     
         print('#', end='')
-    elif i == 31:            # @
+    elif i == 31:           
         print('@', end='')
-    elif i == 32:            # #
+    elif i == 32:           
         print('#', end='')
-    elif i == 33:            # :
+    elif i == 33:            
         print(':', end='')
-    elif i == 34:            # S
+    elif i == 34:            
         print('S', end='')
-    elif 35 <= i <= 36:      # #@
+    elif 35 <= i <= 36:     
         print('#', end='')
-    elif i == 37:            # @
+    elif i == 37:            
         print('@', end='')
-    else:                    # remaining dots
+    else:                    
         print('.', end='')
 print()
 # /////////////////
 width = 60
 
 for i in range(width):
-    if i == 17:             # first :
+    if i == 17:            
         print(':', end='')
-    elif 18 <= i <= 22:     # #####
+    elif 18 <= i <= 22:    
         print('#', end='')
-    elif 23 <= i <= 27:     # @@@@@
+    elif 23 <= i <= 27:     
         print('@', end='')
-    elif 28 <= i <= 31:     # ####
+    elif 28 <= i <= 31:     
         print('#', end='')
-    elif i == 32:            # S
+    elif i == 32:            
         print('S', end='')
-    elif i == 33:            # :
+    elif i == 33:            
         print(':', end='')
-    elif i == 34:            # .
+    elif i == 34:           
         print('.', end='')
-    elif i == 35:            # :
+    elif i == 35:           
         print(':', end='')
-    elif i == 36:            # S
+    elif i == 36:            
         print('S', end='')
-    elif i == 37:            # #
+    elif i == 37:            
         print('#', end='')
-    elif 38 <= i <= 39:      # @@
+    elif 38 <= i <= 39:     
         print('@', end='')
-    elif i == 40:            # #
+    elif i == 40:            
         print('#', end='')
-    else:                    # remaining dots
+    else:                   
         print('.', end='')
 print()
-# //////////////////
+
 width = 60
 
 for i in range(width):
